@@ -1,0 +1,74 @@
+/* Reset default margins and paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+/* Body styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px 20px 40px 60px; /* shorthand for all sides */
+}
+
+/* Wrapper for your form and table section */
+#all {
+  margin-top: 20px;
+  margin-left: 40px;
+}
+
+
+h1 {
+  padding-bottom: 20px;
+}
+
+
+input, button {
+  padding: 8px;
+  margin: 5px;
+  font-size: 16px;
+}
+
+
+table {
+  width: 80%;
+  margin-top: 20px;
+
+  border-collapse:collapse;
+}
+
+th, td {
+  padding: 20px;
+  text-align: center;
+  border: 2px solid #070707;
+}
+
+.delete-btn{
+    background-color: red;
+}
+.edit-btn{
+    background-color: blue;
+    color: white;
+}
+
+
+.edit-btn, .delete-btn {
+  cursor: pointer;
+  padding: 8px 15px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+
+.edit-btn:hover, .delete-btn:hover {
+  background-color: #cfd0f0;
+  color: blue;
+}
+
+.update{
+    background-color:blue;
+    color: white !important;
+}
+
+
